@@ -1,13 +1,18 @@
 接口API
 1.添加旅拍接口文档
+
 1.1接口名
 /travel/addTravel
+
 1.2接口请求类型 POST
+
 1.3接口描述
 给数据库中添加旅拍数据
+
 3 请求参数
 参数	参数类型	参数描述
 travel	JSON	旅拍的对象
+
 travel
 参数	参数类型	是否必须	参数描述
 departureTime	Long	是	出发的时间
@@ -59,7 +64,7 @@ positionState	Integer	否	当前的地址的状态（1为门票，2为景点）
 
 1.4输入参数格式
 travel
-	
+  `{ 
         "departureTime": 1234,
         "daysOfPlay": 2,
         "perCapita": 2.0,
@@ -73,42 +78,47 @@ travel
         "seasons": [],
         "titleCatalogTravels": []
 }
+`
 
+	
 
 playMethods
 
-"playMethods": [
+"playMethods": 
+
+`[
             {"id":"1"},{"id":"2"}
-                        ]
+                        ]`
 
 Seasons
   
-   "seasons": [
+   "seasons":
+`[
             {"id":"1"},{"id":"2"}
                 ]
-
+` 
 titleCatalogTravels 
 
-  "titleCatalogTravels": [
+  "titleCatalogTravels":`[
         			    {
         				"titleName":"第一个目录",
                 		        "address": "成都市",
         				"titleDetails":[]
         			    }
-        	                ]
+        	                ]` 
 titleDetails
 
-   "titleDetails":[
+   "titleDetails":`[
         		{"desc":"这是第二.1个目录的标题描述",
         		  "titleTextImgs":[]},
         		{"desc":"这是第二.2个目录的标题描述",
         		 "titleTextImgs":[]}
-        		]
+        		]`
 
 
 titleTextImgs
 
- "titleTextImgs":[
+ "titleTextImgs":`[
                         {"state":3,
                          "strategy":"这是旅游经验"},	
                         {"describe":"图片地址",
@@ -118,13 +128,13 @@ titleTextImgs
                          "img":"http://192.168.1.1.0/date/name",
                          "position":"13",
                          "positionState:}
-        	         ]
+        	         ]`
 
 1.5 输出参数格式
-
- {
+`{
 "code": 2000,"message": "请求成功"
-}
+}`
+ 
 
 参数	参数类型	是否必须	描述
 Code	Integer	是	当前请求的
